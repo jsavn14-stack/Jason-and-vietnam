@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://jsavn14-stack.github.io/Jason-and-vietnam/sitemap.xml
+Sitemap: https://jasonatvietnam.com/sitemap.xml
